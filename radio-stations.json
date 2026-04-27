@@ -1,0 +1,12 @@
+[
+  {
+    "name": "radio1",
+    "title": "Radio Stream 1",
+    "url": "https://example.com/stream.mp3"
+  },
+  {
+    "name": "radio2",
+    "title": "Radio Stream 2",
+    "url": "https://example.com/live.aac"
+  }
+]

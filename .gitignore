@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# local bot data
+guild-data/
+
+# logs and cache
+logs/
+*.log
+.cache/
+.npm/
+tmp/
+temp/
+
+# local media / backup
+music/
+*.mp3
+*.zip
+music-bot.zip
+
+# editor/system
+.vscode/
+.DS_Store
+Thumbs.db
